@@ -1,19 +1,17 @@
 [config]
 
-# Old hyprland template
-# [templates.hyprland]
-# input_path = "./templates/hyprland-colors.conf"
-# output_path = "~/.config/hypr/colors.conf"
-
 [templates.hyprland]
-input_path = "./templates/hyprlua-colors.lua"
-output_path = "~/.config/hypr/colors.lua"
+input_path  = "./templates/hyprland"
+output_path = "./colors/hypr/colors.lua"
+pre_hook    = "mkdir -p ./colors/hypr"
 
 [templates.kitty]
-input_path = "./templates/kitty-colors.conf"
-output_path = "~/.config/kitty/colors.conf"
-pre_hook = "mkdir -p ~/.config/kitty"
-
+input_path  = "./templates/kitty"
+output_path = "./colors/kitty/colors.conf"
+pre_hook    = "mkdir -p ./colors/kitty"
+post_hook   = "killall -SIGUSR1 kitty"
+ 
 [templates.qs]
-input_path = "./templates/quickshell-colors.json"
-output_path = "~/.config/quickshell/Theme/colors.json"
+input_path  = "./templates/quickshell"
+output_path = "./colors/quickshell/colors.json"
+pre_hook    = "mkdir -p ./colors/quickshell"

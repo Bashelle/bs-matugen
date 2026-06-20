@@ -2,16 +2,16 @@
 
 [templates.hyprland]
 input_path  = "./templates/hyprland"
-output_path = "./colors/hypr/colors.lua"
-pre_hook    = "mkdir -p ./colors/hypr"
+output_path = "~/.config/bashelle/matugen/colors/hypr/colors.lua"
+pre_hook    = "mkdir -p ~/.config/bashelle/matugen/colors/hypr"
 
 [templates.kitty]
 input_path  = "./templates/kitty"
-output_path = "./colors/kitty/colors.conf"
-pre_hook    = "mkdir -p ./colors/kitty"
+output_path = "~/.config/bashelle/matugen/colors/kitty/colors.conf"
+pre_hook    = "mkdir -p ~/.config/bashelle/matugen/colors/kitty"
 post_hook   = "killall -SIGUSR1 kitty"
  
 [templates.qs]
 input_path  = "./templates/quickshell"
-output_path = "./colors/quickshell/colors.json"
-pre_hook    = "mkdir -p ./colors/quickshell"
+output_path = "~/.config/bashelle/matugen/colors/quickshell/colors.json"
+pre_hook    = "mkdir -p ~/.config/bashelle/matugen/colors/quickshell"
